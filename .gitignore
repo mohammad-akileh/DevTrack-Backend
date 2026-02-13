@@ -1,0 +1,7 @@
+venv/
+src/__pycache__/
+*.pyc
+.DS_Store
+*.db
+.env
+pg_data/
